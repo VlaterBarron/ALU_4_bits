@@ -1,0 +1,10 @@
+module ALU_4(
+	input wire [3:0] A,
+	input wire [3:0] B,
+	input wire [2:0] F,
+	output wire R
+);
+
+	
+
+endmodule	
